@@ -6,7 +6,7 @@ import json
 
 import rclpy
 
-from ntrip_ros_base import NTRIPRosBase
+from ntrip_client.ntrip_ros_base import NTRIPRosBase
 from ntrip_client.ntrip_client import NTRIPClient
 
 class NTRIPRos(NTRIPRosBase):
