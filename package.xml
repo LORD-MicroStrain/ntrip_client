@@ -15,6 +15,8 @@
   <depend>nmea_msgs</depend>
   <depend>sensor_msgs</depend>
   <depend>python3-serial</depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
 
   <!-- The export tag contains other, unspecified, tags -->
   <export>
